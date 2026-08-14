@@ -1,0 +1,4 @@
+interface:
+  display_name: "小红书AI插画运营"
+  short_description: "从选题、提示词和排期到合规发布与复检的小红书AI插画运营工作流"
+  default_prompt: "Use $xiaohongshu-ai-illustration-ops to plan and publish a compliant Xiaohongshu AI illustration series."
